@@ -139,6 +139,17 @@ function updateScroll() {
 
 function updateLayout() {
 
+    if(window.innerHeight < Container.offsetHeight) {
+
+Container.style.position = "absolute";
+Container.style.top = "0";
+
+}else{
+
+Container.style.position = "relative";
+
+}
+
     slidesInView = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--x"));
     console.log(currentIndex)
     updateScroll();
@@ -148,8 +159,6 @@ function updateLayout() {
         previousSlidesPerView = slidesPerView;
 
         slidesPerView = slidesInView;
-
-        //currentIndex = Math.floor((currentIndex * previousSlidesPerView) / slidesPerView);
 
         y = (document.querySelectorAll(".slide").length - slidesPerView) % slidesInView;
 
