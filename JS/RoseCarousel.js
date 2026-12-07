@@ -6,10 +6,10 @@ const root = document.documentElement;
 
 const slides = [
 
- {width: "70%", number: "S1 active", image: "Roses/bouquet1.png", badge: "flex", title: "Pink Roses",  text: "Ftesh & Cheerful", description: "Delicate pink roses with a charming touch.", price: "$24"},
- {width: "18%", number: "S2", image: "Roses/bouquet2.png", badge: "none", title: "Red Roses",  text: "Passionate & Romantic", description: "Rich red roses for expressing true love.", price: "$31"},
- {width: "12%", number: "S3", image: "Roses/bouquet3.png", badge: "flex", title: "White Roses",  text: "Pure & Elegant", description: "Elegant white roses for pure moments.", price: "$27"}
- 
+    { width: "70%", number: "S1 active", image: "Roses/bouquet1.png", badge: "flex", title: "Pink Roses", text: "Ftesh & Cheerful", description: "Delicate pink roses with a charming touch.", price: "$24" },
+    { width: "18%", number: "S2", image: "Roses/bouquet2.png", badge: "none", title: "Red Roses", text: "Passionate & Romantic", description: "Rich red roses for expressing true love.", price: "$31" },
+    { width: "12%", number: "S3", image: "Roses/bouquet3.png", badge: "flex", title: "White Roses", text: "Pure & Elegant", description: "Elegant white roses for pure moments.", price: "$27" }
+
 ];
 
 
@@ -56,40 +56,40 @@ slides.forEach(slide => {
 
 function Resize() {
 
- if(window.innerWidth > window.innerHeight){
+    if (window.innerWidth > window.innerHeight) {
 
-  root.style.setProperty("--ia", "100vw");
-  root.style.setProperty("--ib", "360px");
-  root.style.setProperty("--ic", "1200px");
+        root.style.setProperty("--ia", "100vw");
+        root.style.setProperty("--ib", "360px");
+        root.style.setProperty("--ic", "1200px");
 
- }else{
+    } else {
 
-  root.style.setProperty("--ia", "100vw");
-  root.style.setProperty("--ib", "360px");
-  root.style.setProperty("--ic", "1200px");
+        root.style.setProperty("--ia", "100vw");
+        root.style.setProperty("--ib", "360px");
+        root.style.setProperty("--ic", "1200px");
 
- }
+    }
 
-setTimeout(() => {
- 
-if(window.innerHeight < Wrapper.offsetHeight){
+    setTimeout(() => {
 
-  Container.classList.remove("state1");
-  Container.classList.add("state2");
+        if (window.innerHeight < Wrapper.offsetHeight) {
 
- }else{
+            Container.classList.remove("state1");
+            Container.classList.add("state2");
 
-  Container.classList.remove("state2");
-  Container.classList.add("state1");
- 
-}
+        } else {
 
-},500);
- 
+            Container.classList.remove("state2");
+            Container.classList.add("state1");
+
+        }
+
+    }, 500);
+
 }
 
 Resize();
-window.addEventListener("resize",Resize);
+window.addEventListener("resize", Resize);
 
 const Cards = document.querySelectorAll(".card");
 
