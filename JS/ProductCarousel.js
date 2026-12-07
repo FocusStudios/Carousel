@@ -5,23 +5,23 @@ const root = document.documentElement;
 
 const slides = [
 
- {image: "Products/device1.png", badge: "Products/icon1.svg", text: "Premium", title: "Apple", subtitle: "Black Smart Watch", icon1: "Products/heart.svg", description1: "Health Tracking", icon2: "Products/wireless.svg", description2: "Wireless Design", icon3: "Products/screen.svg", description3: "Touch Screen", price: "$229"},
- {image: "Products/device2.png", badge: "Products/icon2.svg", text: "Premium", title: "Apple", subtitle: "Black Smart Watch", icon1: "Products/heart.svg", description1: "Health Tracking", icon2: "Products/wireless.svg", description2: "Wireless Design", icon3: "Products/screen.svg", description3: "Touch Screen", price: "$269"},
- {image: "Products/device3.png", badge: "Products/icon3.svg", text: "Best Seller", title: "JBL", subtitle: "Dark Navy Headphones", icon1: "Products/wireless.svg", description1: "Wireless Audio", icon2: "Products/audio.svg", description2: "Noise Cancellation", icon3: "Products/battery.svg", description3: "Long Battery", price: "$159"},
- {image: "Products/device4.png", badge: "Products/icon4.svg", text: "New Arrival", title: "Apple", subtitle: "Black AirPods", icon1: "Products/wireless.svg", description1: "Wireless Design", icon2: "Products/water.svg", description2: "Water Resistant", icon3: "Products/charge.svg", description3: "Charging Case", price: "$189"},
- {image: "Products/device5.png", badge: "Products/icon5.svg", text: "Premium", title: "SONY", subtitle: "Black Headphones", icon1: "Products/wireless.svg", description1: "Wireless Audio", icon2: "Products/audio.svg", description2: "Noise Cancellation", icon3: "Products/battery.svg", description3: "Long Battery", price: "$229"},
- {image: "Products/device6.png", badge: "Products/icon6.svg", text: "Best Seller", title: "Lenovo", subtitle: "White AirPods", icon1: "Products/wireless.svg", description1: "Wireless Design", icon2: "Products/water.svg", description2: "Water Resistant", icon3: "Products/charge.svg", description3: "Charging Case", price: "$169"},
- {image: "Products/device7.png", badge: "Products/icon7.svg", text: "Best Seller", title: "FLOVEME", subtitle: "Black Power Bank", icon1: "Products/charge.svg", description1: "Fast Charging", icon2: "Products/battery.svg", description2: "High Capacity", icon3: "Products/screen.svg", description3: "Digital Display", price: "$89"},
- {image: "Products/device8.png", badge: "Products/icon8.svg", text: "Best Seller", title: "Beats", subtitle: "Black Headphones", icon1: "Products/wireless.svg", description1: "Wireless Audio", icon2: "Products/audio.svg", description2: "Noise Cancellation", icon3: "Products/battery.svg", description3: "Long Battery", price: "$149"},
- {image: "Products/device9.png", badge: "Products/icon1.svg", text: "Premium", title: "MOMAX", subtitle: "Black Power Bank", icon1: "Products/charge.svg", description1: "Fast Charging", icon2: "Products/battery.svg", description2: "High Capacity", icon3: "Products/screen.svg", description3: "Digital Display", price: "$89"},
- {image: "Products/device10.png", badge: "Products/icon2.svg", text: "Premium", title: "Anker", subtitle: "White Power Bank", icon1: "Products/charge.svg", description1: "Fast Charging", icon2: "Products/battery.svg", description2: "High Capacity", icon3: "Products/screen.svg", description3: "Digital Display", price: "$129"},
- {image: "Products/device11.png", badge: "Products/icon3.svg", text: "Best Seller", title: "Apple", subtitle: "White AirPods", icon1: "Products/wireless.svg", description1: "Wireless Design", icon2: "Products/water.svg", description2: "Water Resistant", icon3: "Products/charge.svg", description3: "Charging Case", price: "$149"},
- {image: "Products/device12.png", badge: "Products/icon4.svg", text: "New Arrival", title: "Apple", subtitle: "ًWhite Smart Watch", icon1: "Products/heart.svg", description1: "Health Tracking", icon2: "Products/wireless.svg", description2: "Wireless Design", icon3: "Products/screen.svg", description3: "Touch Screen", price: "$249"}
+    { image: "Products/device1.png", badge: "Products/icon1.svg", text: "Premium", title: "Apple", subtitle: "Black Smart Watch", icon1: "Products/heart.svg", description1: "Health Tracking", icon2: "Products/wireless.svg", description2: "Wireless Design", icon3: "Products/screen.svg", description3: "Touch Screen", price: "$229" },
+    { image: "Products/device2.png", badge: "Products/icon2.svg", text: "Premium", title: "Apple", subtitle: "Black Smart Watch", icon1: "Products/heart.svg", description1: "Health Tracking", icon2: "Products/wireless.svg", description2: "Wireless Design", icon3: "Products/screen.svg", description3: "Touch Screen", price: "$269" },
+    { image: "Products/device3.png", badge: "Products/icon3.svg", text: "Best Seller", title: "JBL", subtitle: "Dark Navy Headphones", icon1: "Products/wireless.svg", description1: "Wireless Audio", icon2: "Products/audio.svg", description2: "Noise Cancellation", icon3: "Products/battery.svg", description3: "Long Battery", price: "$159" },
+    { image: "Products/device4.png", badge: "Products/icon4.svg", text: "New Arrival", title: "Apple", subtitle: "Black AirPods", icon1: "Products/wireless.svg", description1: "Wireless Design", icon2: "Products/water.svg", description2: "Water Resistant", icon3: "Products/charge.svg", description3: "Charging Case", price: "$189" },
+    { image: "Products/device5.png", badge: "Products/icon5.svg", text: "Premium", title: "SONY", subtitle: "Black Headphones", icon1: "Products/wireless.svg", description1: "Wireless Audio", icon2: "Products/audio.svg", description2: "Noise Cancellation", icon3: "Products/battery.svg", description3: "Long Battery", price: "$229" },
+    { image: "Products/device6.png", badge: "Products/icon6.svg", text: "Best Seller", title: "Lenovo", subtitle: "White AirPods", icon1: "Products/wireless.svg", description1: "Wireless Design", icon2: "Products/water.svg", description2: "Water Resistant", icon3: "Products/charge.svg", description3: "Charging Case", price: "$169" },
+    { image: "Products/device7.png", badge: "Products/icon7.svg", text: "Best Seller", title: "FLOVEME", subtitle: "Black Power Bank", icon1: "Products/charge.svg", description1: "Fast Charging", icon2: "Products/battery.svg", description2: "High Capacity", icon3: "Products/screen.svg", description3: "Digital Display", price: "$89" },
+    { image: "Products/device8.png", badge: "Products/icon8.svg", text: "Best Seller", title: "Beats", subtitle: "Black Headphones", icon1: "Products/wireless.svg", description1: "Wireless Audio", icon2: "Products/audio.svg", description2: "Noise Cancellation", icon3: "Products/battery.svg", description3: "Long Battery", price: "$149" },
+    { image: "Products/device9.png", badge: "Products/icon1.svg", text: "Premium", title: "MOMAX", subtitle: "Black Power Bank", icon1: "Products/charge.svg", description1: "Fast Charging", icon2: "Products/battery.svg", description2: "High Capacity", icon3: "Products/screen.svg", description3: "Digital Display", price: "$89" },
+    { image: "Products/device10.png", badge: "Products/icon2.svg", text: "Premium", title: "Anker", subtitle: "White Power Bank", icon1: "Products/charge.svg", description1: "Fast Charging", icon2: "Products/battery.svg", description2: "High Capacity", icon3: "Products/screen.svg", description3: "Digital Display", price: "$129" },
+    { image: "Products/device11.png", badge: "Products/icon3.svg", text: "Best Seller", title: "Apple", subtitle: "White AirPods", icon1: "Products/wireless.svg", description1: "Wireless Design", icon2: "Products/water.svg", description2: "Water Resistant", icon3: "Products/charge.svg", description3: "Charging Case", price: "$149" },
+    { image: "Products/device12.png", badge: "Products/icon4.svg", text: "New Arrival", title: "Apple", subtitle: "ًWhite Smart Watch", icon1: "Products/heart.svg", description1: "Health Tracking", icon2: "Products/wireless.svg", description2: "Wireless Design", icon3: "Products/screen.svg", description3: "Touch Screen", price: "$249" }
 
 ];
 
 
-slides.forEach((slide,index) => {
+slides.forEach((slide, index) => {
 
 
     slider.innerHTML += `
@@ -107,43 +107,43 @@ const Likes = document.querySelectorAll(".slide .like");
 
 Likes.forEach(Like => {
 
-Like.addEventListener("click",() => {
+    Like.addEventListener("click", () => {
 
-if(Like.classList.contains("active")){Like.classList.remove("active");}else{Like.classList.add("active");}
+        if (Like.classList.contains("active")) { Like.classList.remove("active"); } else { Like.classList.add("active"); }
 
-});
+    });
 
 });
 
 function Resize() {
 
-if(window.innerWidth > window.innerHeight){
+    if (window.innerWidth > window.innerHeight) {
 
-root.style.setProperty("--ia", "100vw");
-root.style.setProperty("--ib", "360px");
-root.style.setProperty("--ic", "1200px");
+        root.style.setProperty("--ia", "100vw");
+        root.style.setProperty("--ib", "360px");
+        root.style.setProperty("--ic", "1200px");
 
-}else{
+    } else {
 
-root.style.setProperty("--ia", "100vw");
-root.style.setProperty("--ib", "360px");
-root.style.setProperty("--ic", "1200px");
+        root.style.setProperty("--ia", "100vw");
+        root.style.setProperty("--ib", "360px");
+        root.style.setProperty("--ic", "1200px");
 
-}
+    }
 
-if(window.innerHeight < Container.offsetHeight){
+    if (window.innerHeight < Container.offsetHeight) {
 
-Wrapper.classList.remove("state1");
-Wrapper.classList.add("state2");
+        Wrapper.classList.remove("state1");
+        Wrapper.classList.add("state2");
 
-}else{
+    } else {
 
-Wrapper.classList.remove("state2");
-Wrapper.classList.add("state1");
+        Wrapper.classList.remove("state2");
+        Wrapper.classList.add("state1");
 
-}
+    }
 
 }
 
 Resize();
-window.addEventListener("resize",Resize);
+window.addEventListener("resize", Resize);
