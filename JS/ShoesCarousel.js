@@ -7,16 +7,16 @@ const root = document.documentElement;
 
 const slides = [
 
- {gradient: "linear-gradient(#D6D6D6,#606060)", color: "#606060", brand: "adidas", image: "Shoes/shoes1.png", Title: "Running Shoes", Color: "Black", price1: "£49", price2: "£84", off: "Shoes/50Off.svg", display: "flex", logo: "Shoes/adidas.svg", activeSize: 9},
- {gradient: "linear-gradient(#A7A7A7,#666666)", color: "#666666", brand: "adidas", image: "Shoes/shoes2.png", Title: "Running Shoes", Color: "Grey", price1: "£71", price2: "£89", off: "Shoes/50Off.svg", display: "none", logo: "Shoes/adidas.svg", activeSize: 7},
- {gradient: "linear-gradient(#DEDEDE,#898989)", color: "#898989", brand: "adidas", image: "Shoes/shoes3.png", Title: "Running Shoes", Color: "White", price1: "£61", price2: "£84", off: "Shoes/25Off.svg", display: "flex", logo: "Shoes/adidas.svg", activeSize: 6},
- {gradient: "linear-gradient(#4799FF,#004DAD)", color: "#004DAD", brand: "nike", image: "Shoes/shoes4.png", Title: "Air Jordan 1", Color: "Royal Blue", price1: "£112", price2: "£149", off: "Shoes/25Off.svg", display: "flex", logo: "Shoes/nike.svg", activeSize: 8},
- {gradient: "linear-gradient(#FFEB52,#AD9A00)", color: "#AD9A00", brand: "nike", image: "Shoes/shoes5.png", Title: "Air Jordan 1", Color: "Yellow", price1: "£129", price2: "£149", off: "Shoes/50Off.svg", display: "none", logo: "Shoes/nike.svg", activeSize: 9},
- {gradient: "linear-gradient(#FF5274,#A30021)", color: "#A30021", brand: "nike", image: "Shoes/shoes6.png", Title: "Air Jordan 1", Color: "Red", price1: "£129", price2: "£149", off: "Shoes/50Off.svg", display: "none", logo: "Shoes/nike.svg", activeSize: 6},
- {gradient: "linear-gradient(#C9C9C9,#555555)", color: "#555555", brand: "puma", image: "Shoes/shoes7.png", Title: "Speedcat Sneakers", Color: "Black", price1: "£59", price2: "£109", off: "Shoes/50Off.svg", display: "flex", logo: "Shoes/puma.svg", activeSize: 8},
- {gradient: "linear-gradient(#D6D6D6,#606060)", color: "#606060", brand: "puma", image: "Shoes/shoes8.png", Title: "Speedcat Sneakers", Color: "White", price1: "£71", price2: "£94", off: "Shoes/25Off.svg", display: "flex", logo: "Shoes/puma.svg", activeSize: 7},
- {gradient: "linear-gradient(#F9BACD,#D9387A)", color: "#D9387A", brand: "puma", image: "Shoes/shoes9.png", Title: "Speedcat Sneakers", Color: "Pink", price1: "£91", price2: "£109", off: "Shoes/25Off.svg", display: "none", logo: "Shoes/puma.svg", activeSize: 9}
- 
+    { gradient: "linear-gradient(#D6D6D6,#606060)", color: "#606060", brand: "adidas", image: "Shoes/shoes1.png", Title: "Running Shoes", Color: "Black", price1: "£49", price2: "£84", off: "Shoes/50Off.svg", display: "flex", logo: "Shoes/adidas.svg", activeSize: 9 },
+    { gradient: "linear-gradient(#A7A7A7,#666666)", color: "#666666", brand: "adidas", image: "Shoes/shoes2.png", Title: "Running Shoes", Color: "Grey", price1: "£71", price2: "£89", off: "Shoes/50Off.svg", display: "none", logo: "Shoes/adidas.svg", activeSize: 7 },
+    { gradient: "linear-gradient(#DEDEDE,#898989)", color: "#898989", brand: "adidas", image: "Shoes/shoes3.png", Title: "Running Shoes", Color: "White", price1: "£61", price2: "£84", off: "Shoes/25Off.svg", display: "flex", logo: "Shoes/adidas.svg", activeSize: 6 },
+    { gradient: "linear-gradient(#4799FF,#004DAD)", color: "#004DAD", brand: "nike", image: "Shoes/shoes4.png", Title: "Air Jordan 1", Color: "Royal Blue", price1: "£112", price2: "£149", off: "Shoes/25Off.svg", display: "flex", logo: "Shoes/nike.svg", activeSize: 8 },
+    { gradient: "linear-gradient(#FFEB52,#AD9A00)", color: "#AD9A00", brand: "nike", image: "Shoes/shoes5.png", Title: "Air Jordan 1", Color: "Yellow", price1: "£129", price2: "£149", off: "Shoes/50Off.svg", display: "none", logo: "Shoes/nike.svg", activeSize: 9 },
+    { gradient: "linear-gradient(#FF5274,#A30021)", color: "#A30021", brand: "nike", image: "Shoes/shoes6.png", Title: "Air Jordan 1", Color: "Red", price1: "£129", price2: "£149", off: "Shoes/50Off.svg", display: "none", logo: "Shoes/nike.svg", activeSize: 6 },
+    { gradient: "linear-gradient(#C9C9C9,#555555)", color: "#555555", brand: "puma", image: "Shoes/shoes7.png", Title: "Speedcat Sneakers", Color: "Black", price1: "£59", price2: "£109", off: "Shoes/50Off.svg", display: "flex", logo: "Shoes/puma.svg", activeSize: 8 },
+    { gradient: "linear-gradient(#D6D6D6,#606060)", color: "#606060", brand: "puma", image: "Shoes/shoes8.png", Title: "Speedcat Sneakers", Color: "White", price1: "£71", price2: "£94", off: "Shoes/25Off.svg", display: "flex", logo: "Shoes/puma.svg", activeSize: 7 },
+    { gradient: "linear-gradient(#F9BACD,#D9387A)", color: "#D9387A", brand: "puma", image: "Shoes/shoes9.png", Title: "Speedcat Sneakers", Color: "Pink", price1: "£91", price2: "£109", off: "Shoes/25Off.svg", display: "none", logo: "Shoes/puma.svg", activeSize: 9 }
+
 ];
 
 
@@ -85,45 +85,45 @@ slides.forEach(slide => {
 
 const Slides = document.querySelectorAll(".slide");
 
-Slides.forEach((Slide,index) => {
+Slides.forEach((Slide, index) => {
 
-Slide.querySelectorAll(".size ul li").forEach(button => {
+    Slide.querySelectorAll(".size ul li").forEach(button => {
 
-const activeSize = slides[index].activeSize;
+        const activeSize = slides[index].activeSize;
 
-  if (Number(button.dataset.size) === activeSize) {
+        if (Number(button.dataset.size) === activeSize) {
             button.classList.add("active");
         }
 
-button.addEventListener("click",() => {
+        button.addEventListener("click", () => {
 
-Slide.querySelector(".size ul li.active").classList.remove("active");
-button.classList.add("active");
+            Slide.querySelector(".size ul li.active").classList.remove("active");
+            button.classList.add("active");
 
-});
+        });
 
-});
+    });
 
 });
 
 function size() {
 
-let Slides = document.querySelectorAll(".slide");
+    let Slides = document.querySelectorAll(".slide");
 
-Slides.forEach(Slide => {
+    Slides.forEach(Slide => {
 
-Slide.querySelectorAll(".size ul li").forEach(button => {
+        Slide.querySelectorAll(".size ul li").forEach(button => {
 
-button.addEventListener("click",() => {
+            button.addEventListener("click", () => {
 
-Slide.querySelector(".size ul li.active").classList.remove("active");
-button.classList.add("active");
+                Slide.querySelector(".size ul li.active").classList.remove("active");
+                button.classList.add("active");
 
-});
+            });
 
-});
+        });
 
-});
+    });
 
 }
 
@@ -132,54 +132,54 @@ size();
 
 left.addEventListener("click", () => {
 
-let Slides = document.querySelectorAll(".slide");
+    let Slides = document.querySelectorAll(".slide");
 
-slider.append(Slides[0]);
+    slider.append(Slides[0]);
 
-size();
+    size();
 
 });
 
 
 right.addEventListener("click", () => {
 
-let Slides = document.querySelectorAll(".slide");
+    let Slides = document.querySelectorAll(".slide");
 
-slider.prepend(Slides[Slides.length - 1]);
+    slider.prepend(Slides[Slides.length - 1]);
 
-size();
+    size();
 
 });
 
 function Resize() {
 
-if(window.innerWidth > window.innerHeight){
+    if (window.innerWidth > window.innerHeight) {
 
-root.style.setProperty("--ia", "100vw");
-root.style.setProperty("--ib", "360px");
-root.style.setProperty("--ic", "1200px");
+        root.style.setProperty("--ia", "100vw");
+        root.style.setProperty("--ib", "360px");
+        root.style.setProperty("--ic", "1200px");
 
-}else{
+    } else {
 
-root.style.setProperty("--ia", "100vw");
-root.style.setProperty("--ib", "360px");
-root.style.setProperty("--ic", "1200px");
+        root.style.setProperty("--ia", "100vw");
+        root.style.setProperty("--ib", "360px");
+        root.style.setProperty("--ic", "1200px");
 
-}
+    }
 
-if(window.innerHeight < Container.offsetHeight){
+    if (window.innerHeight < Container.offsetHeight) {
 
-Wrapper.classList.remove("state1");
-Wrapper.classList.add("state2");
+        Wrapper.classList.remove("state1");
+        Wrapper.classList.add("state2");
 
-}else{
+    } else {
 
-Wrapper.classList.remove("state2");
-Wrapper.classList.add("state1");
+        Wrapper.classList.remove("state2");
+        Wrapper.classList.add("state1");
 
-}
+    }
 
 }
 
 Resize();
-window.addEventListener("resize",Resize);
+window.addEventListener("resize", Resize);
