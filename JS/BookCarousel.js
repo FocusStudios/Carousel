@@ -5,12 +5,12 @@ const carousel = document.querySelector(".carousel");
 
 const slides = [
 
- {color: "#001238", image: "Books/book1.png", icon: "Books/Icon1.svg", category: "MAGIC", title: "Charting Stars", author: "Micheline Ryckman", summary: "Stella follows her dreams while discovering courage, love, and purpose."},
- {color: "#330B00", image: "Books/book2.png", icon: "Books/Icon2.svg", category: "CLASSIC", title: "Anne de Ingleside", author: "L.M. Montgomery", summary: "Anne discovers the true meaning of family, love, and belonging."},
- {color: "#00240A", image: "Books/book3.png", icon: "Books/Icon3.svg", category: "HISTORICAL", title: "Little Women", author: "Louisa May Alcott", summary: "Jo March pursues her dreams while cherishing family, love, and resilience."},
- {color: "#33002A", image: "Books/book4.png", icon: "Books/Icon4.svg", category: "FANTASY", title: "A Dança da Floresta", author: "Juliet Marillier", summary: "Sorcha sacrifices everything to save her family through courage and love."},
- {color: "#1C003D", image: "Books/book5.png", icon: "Books/Icon5.svg", category: "MYTHS", title: "The Girl in the Tower", author: "Katherine Arden", summary: "Vasya embraces her destiny while battling dark forces and ancient magic."}
- 
+    { color: "#001238", image: "Books/book1.png", icon: "Books/Icon1.svg", category: "MAGIC", title: "Charting Stars", author: "Micheline Ryckman", summary: "Stella follows her dreams while discovering courage, love, and purpose." },
+    { color: "#330B00", image: "Books/book2.png", icon: "Books/Icon2.svg", category: "CLASSIC", title: "Anne de Ingleside", author: "L.M. Montgomery", summary: "Anne discovers the true meaning of family, love, and belonging." },
+    { color: "#00240A", image: "Books/book3.png", icon: "Books/Icon3.svg", category: "HISTORICAL", title: "Little Women", author: "Louisa May Alcott", summary: "Jo March pursues her dreams while cherishing family, love, and resilience." },
+    { color: "#33002A", image: "Books/book4.png", icon: "Books/Icon4.svg", category: "FANTASY", title: "A Dança da Floresta", author: "Juliet Marillier", summary: "Sorcha sacrifices everything to save her family through courage and love." },
+    { color: "#1C003D", image: "Books/book5.png", icon: "Books/Icon5.svg", category: "MYTHS", title: "The Girl in the Tower", author: "Katherine Arden", summary: "Vasya embraces her destiny while battling dark forces and ancient magic." }
+
 ];
 
 
@@ -61,53 +61,53 @@ const Cards = document.querySelectorAll(".card");
 
 Cards.forEach(Card => {
 
- Card.addEventListener("click", (e) => {
+    Card.addEventListener("click", (e) => {
 
-  if (e.target.closest(".card button")) return;
+        if (e.target.closest(".card button")) return;
 
-    Cards.forEach(card => {
+        Cards.forEach(card => {
 
-     if (card !== Card && card.classList.contains("active")) {
+            if (card !== Card && card.classList.contains("active")) {
 
-      card.classList.remove("active");
+                card.classList.remove("active");
 
-     }
+            }
+
+        });
+
+        Card.classList.toggle("active");
 
     });
-
-  Card.classList.toggle("active");
-
- });
 
 });
 
 
 document.addEventListener("click", (e) => {
 
-if (e.target.closest(".card")) return;
+    if (e.target.closest(".card")) return;
 
-Cards.forEach(card => {card.classList.remove("active");});
+    Cards.forEach(card => { card.classList.remove("active"); });
 
 });
 
 
 function Resize() {
 
- setTimeout(() => {
+    setTimeout(() => {
 
- if(window.innerHeight < Container.offsetHeight){
+        if (window.innerHeight < Container.offsetHeight) {
 
-     MainWrapper.style.height = `${Container.offsetHeight}px`;
+            MainWrapper.style.height = `${Container.offsetHeight}px`;
 
- }else{
+        } else {
 
-     MainWrapper.style.height = "100%";
+            MainWrapper.style.height = "100%";
 
- }
+        }
 
-},500);
+    }, 500);
 
 }
 
 Resize();
-window.addEventListener("resize",Resize);
+window.addEventListener("resize", Resize);
