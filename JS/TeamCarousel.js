@@ -62,6 +62,7 @@ let numberOfDots;
 let currentIndex = 0;
 let P = 0;
 let y;
+let x = 0;
 
 // Autoplay logic
 let autoplayTimer = null;
@@ -73,15 +74,18 @@ function updateScroll() {
 
   if (currentIndex > (numberOfDots - 1)) { currentIndex = numberOfDots - 1; } else if (currentIndex < 0) { currentIndex = 0; }
 
-  console.log(currentIndex);
-
   for (let i = 0; i < document.querySelectorAll(".slide").length; i++) {
+
+    if (carousel.classList.contains("backward") && currentIndex == 0) { x = 0; } else if (carousel.classList.contains("forward") && currentIndex == numberOfDots - 1) { x = slidesInView - y; }
+
+    if (y == 0) { x = 0; }
 
     document.querySelectorAll(".slide")[i].style.left = `clamp(
     calc(100vw - ${document.querySelectorAll(".slide").length - i} * var(--scrollWidth)),
-    calc(${i - slidesInView * currentIndex} * var(--scrollWidth) + var(--gap) + var(--x)),
+    calc(${i - slidesInView * currentIndex + x} * var(--scrollWidth) + var(--gap) + var(--x)),
     calc(var(--gap) + ${i} * var(--scrollWidth))
   )`;
+
 
   }
 
@@ -99,16 +103,16 @@ function updateScroll() {
 
 function updateLayout() {
 
-  if(window.innerHeight < Container.offsetHeight) {
+  if (window.innerHeight < Container.offsetHeight) {
 
-Container.style.position = "absolute";
-Container.style.top = "0";
+    Container.style.position = "absolute";
+    Container.style.top = "0";
 
-}else{
+  } else {
 
-Container.style.position = "relative";
+    Container.style.position = "relative";
 
-}
+  }
 
   slidesInView = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--slidesInView"));
 
@@ -141,6 +145,16 @@ Container.style.position = "relative";
       dot.addEventListener("click", () => {
 
         stopAutoplay();
+
+        if (currentIndex < i) {
+
+          carousel.classList.replace("backward", "forward");
+
+        } else {
+
+          carousel.classList.replace("forward", "backward");
+
+        }
 
         currentIndex = i;
 
@@ -175,7 +189,10 @@ window.addEventListener("resize", updateLayout);
 
 function forward() {
 
+
+  carousel.classList.replace("backward", "forward");
   currentIndex++;
+
   updateScroll();
 
 }
@@ -183,11 +200,12 @@ function forward() {
 
 function backward() {
 
+  carousel.classList.replace("forward", "backward");
   currentIndex--;
+
   updateScroll();
 
 }
-
 
 function dragStart(e) {
 
@@ -224,7 +242,7 @@ function dragging(e) {
 
     document.querySelectorAll(".slide")[i].style.left = `clamp(
     calc(100vw - ${document.querySelectorAll(".slide").length - i} * var(--scrollWidth) + ${dx}px),
-    calc(${i - slidesInView * currentIndex} * var(--scrollWidth) + var(--gap) + var(--x) + ${dx}px),
+    calc(${i - slidesInView * currentIndex + x} * var(--scrollWidth) + var(--gap) + var(--x) + ${dx}px),
     calc(var(--gap) + ${i} * var(--scrollWidth) + ${dx}px)
   )`;
 
