@@ -102,6 +102,7 @@ let numberOfDots;
 let currentIndex = 0;
 let P = 0;
 let y;
+let x = 0;
 
 // Autoplay logic
 let autoplayTimer = null;
@@ -113,13 +114,15 @@ function updateScroll() {
 
     if (currentIndex > (numberOfDots - 1)) { currentIndex = numberOfDots - 1; } else if (currentIndex < 0) { currentIndex = 0; }
 
-    console.log(currentIndex);
-
     for (let i = 0; i < document.querySelectorAll(".slide").length; i++) {
+
+        if (carousel.classList.contains("backward") && currentIndex == 0) { x = 0; } else if (carousel.classList.contains("forward") && currentIndex == numberOfDots - 1) { x = slidesInView - y; }
+
+        if (y == 0) { x = 0; }
 
         document.querySelectorAll(".slide")[i].style.left = `clamp(
     calc(100vw - ${document.querySelectorAll(".slide").length - i} * (var(--width) + var(--gap)) - var(--gap)),
-    calc(${i - slidesInView * currentIndex} * (var(--width) + var(--gap)) + 2*var(--gap)),
+    calc(${i - slidesInView * currentIndex + x} * (var(--width) + var(--gap)) + 2*var(--gap)),
     calc(2*var(--gap) + ${i} * (var(--width) + var(--gap)))
   )`;
 
@@ -139,19 +142,8 @@ function updateScroll() {
 
 function updateLayout() {
 
-    if(window.innerHeight < Container.offsetHeight) {
-
-Container.style.position = "absolute";
-Container.style.top = "0";
-
-}else{
-
-Container.style.position = "relative";
-
-}
-
     slidesInView = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--x"));
-    console.log(currentIndex)
+
     updateScroll();
 
     setTimeout(() => {
@@ -179,6 +171,16 @@ Container.style.position = "relative";
             dot.addEventListener("click", () => {
 
                 stopAutoplay();
+
+                if (currentIndex < i) {
+
+                    carousel.classList.replace("backward", "forward");
+
+                } else {
+
+                    carousel.classList.replace("forward", "backward");
+
+                }
 
                 currentIndex = i;
 
@@ -213,6 +215,7 @@ window.addEventListener("resize", updateLayout);
 
 function forward() {
 
+    carousel.classList.replace("backward", "forward");
     currentIndex++;
     updateScroll();
 
@@ -221,6 +224,7 @@ function forward() {
 
 function backward() {
 
+    carousel.classList.replace("forward", "backward");
     currentIndex--;
     updateScroll();
 
@@ -262,7 +266,7 @@ function dragging(e) {
 
         document.querySelectorAll(".slide")[i].style.left = `clamp(
     calc(100vw - ${document.querySelectorAll(".slide").length - i} * (var(--width) + var(--gap)) - var(--gap) + ${dx}px),
-    calc(${i - slidesInView * currentIndex} * (var(--width) + var(--gap)) + 2*var(--gap) + ${dx}px),
+    calc(${i - slidesInView * currentIndex + x} * (var(--width) + var(--gap)) + 2*var(--gap) + ${dx}px),
     calc(2*var(--gap) + ${i} * (var(--width) + var(--gap)) + ${dx}px)
   )`;
 
