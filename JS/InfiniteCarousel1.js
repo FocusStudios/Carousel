@@ -105,6 +105,11 @@ let y;
 let P = 0;
 
 
+// Autoplay logic
+let autoplayTimer = null;
+let autoplayInterval = 3000;
+let idleTimeout = null;
+
 let totalRealSlides = document.querySelectorAll(".slide").length;
 
 for (let i = 0; i < totalRealSlides; i++) {
@@ -394,10 +399,6 @@ right.addEventListener('click', () => {
 
 });
 
-// Autoplay logic
-let autoplayTimer = null;
-let autoplayInterval = 3000;
-let idleTimeout = null;
 
 function startAutoplay() {
 
