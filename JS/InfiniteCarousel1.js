@@ -134,9 +134,18 @@ function updateScroll() {
 
 function updateLayout() {
 
+  if (window.innerHeight < Container.offsetHeight) {
+
+    Container.style.position = "absolute";
+    Container.style.top = "0";
+
+  } else {
+
+    Container.style.position = "relative";
+
+  }
+
   SlidesPerView = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--x"));
-
-
 
   numberOfDots = Math.floor(totalRealSlides / SlidesPerView);
 
